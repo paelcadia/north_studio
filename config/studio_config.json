@@ -1,0 +1,27 @@
+{
+  "tts": {
+    "default_provider": "edge",
+    "edge_voices": {
+      "yt_en": "en-US-AndrewNeural",
+      "yt_id": "id-ID-ArdiNeural",
+      "tiktok": "id-ID-ArdiNeural"
+    },
+    "elevenlabs": {
+      "model_id": "eleven_multilingual_v2",
+      "voice_ids": {
+        "yt_en": "",
+        "yt_id": "",
+        "tiktok": ""
+      }
+    }
+  },
+  "video": {
+    "default_provider": "mock",
+    "resolutions": {
+      "yt_en": [1920, 1080],
+      "yt_id": [1920, 1080],
+      "tiktok": [1080, 1920]
+    }
+  },
+  "active_style_skills": []
+}
